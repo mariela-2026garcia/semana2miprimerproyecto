@@ -1,0 +1,36 @@
+# Clase relacionada con un objeto del mundo real
+
+class Carro:
+    
+    # Constructor
+    def _init_(self, marca, color, velocidad):
+        self.marca = marca
+        self.color = color
+        self.velocidad = velocidad
+
+    # Método para acelerar
+    def acelerar(self):
+        self.velocidad += 20
+        print(f"El carro {self.marca} aceleró. Velocidad actual: {self.velocidad} km/h")
+
+    # Método para frenar
+    def frenar(self):
+        self.velocidad -= 10
+        print(f"El carro {self.marca} frenó. Velocidad actual: {self.velocidad} km/h")
+
+
+# Crear objetos
+carro1 = Carro("Toyota", "Rojo", 60)
+carro2 = Carro("Chevrolet", "Azul", 80)
+
+# Mostrar información
+print("Datos del carro 1:")
+print(carro1.marca, carro1.color, carro1.velocidad)
+
+print("\nDatos del carro 2:")
+print(carro2.marca, carro2.color, carro2.velocidad)
+
+# Ejecutar métodos
+print("\nAcciones:")
+carro1.acelerar()
+carro2.frenar()
